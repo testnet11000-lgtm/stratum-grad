@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: stratumgrad
+    runtime: static
+    buildCommand: echo "Static HTML site - no build required"
+    staticPublishPath: .
